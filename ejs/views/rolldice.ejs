@@ -7,5 +7,8 @@
 </head>
 <body>
     <h1> the value of the dice is: <%= diceValue %> </h1>
+    <% if(diceValue === 6) { %>
+        <p>you won the game</p>
+    <% } %>
 </body>
 </html>

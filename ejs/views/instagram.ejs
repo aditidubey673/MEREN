@@ -1,0 +1,18 @@
+<%- include('includes/head.ejs') %>
+<body>
+    <h1>Welcome to the Instagram page</h1>
+    <p>wellcome <%= data.name %></p>
+    <p>Followers: <%= data.followers %></p>
+    <p>Following: <%= data.following %></p>
+    <ul>
+        <% for(let value of data.posts) { %>
+            <img src="<%= value.image %>" alt="Post Image">
+            <li>Likes: <%= value.likes %></li>
+            <li>Comments: <%= value.comments %></li>
+        <% } %>
+    </ul>
+    <button class="btn">click me</button>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+</body>
+<script src="/index.js"></script>
+</html>
