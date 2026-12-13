@@ -1,0 +1,24 @@
+body{
+    padding: 20px;
+    background-color: rgb(52, 53, 52);
+}
+
+.chat{
+    border: 1px solid rgb(39, 244, 56);
+    background-color: lightgray;
+    padding: 16px;
+    display: inline-block;
+    border-radius: 16px;
+}
+
+.msg{
+    background-color: rgb(125, 129, 129);
+    color: white;
+    border-radius: 4px;
+}
+
+.head{
+   color: rgb(38, 248, 73);
+    font-weight: bold;
+    font-style: italic;
+}
