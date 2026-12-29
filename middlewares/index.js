@@ -27,14 +27,27 @@ app.use("/random",(req,res,next)=>{
     next();
 });
 
-app.use("/api",(req,res,next)=>{
+const checktoken=(req,res,next)=>{
     let {token}=req.query;
     if(token=="giveaccess"){
         next();
     }
     res.send("ACCESS DENIED");
-})
+};
 
+app.get("/err",checktoken,(req,res)=>{
+    abcd=abcd;
+});
+
+app.use((err,req,res,next)=>{
+    let {status=500,message="SOME ERROR"}=err;
+    res.status(status).send(message);
+   
+});
+
+// app.use((req,res)=>{
+//     res.status(404).send("page not found");
+// });
 app.use("/api",(req,res)=>{
     res.send("Data");
 });
